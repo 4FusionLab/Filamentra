@@ -1,4 +1,5 @@
 <h1 align="center">Filamentra for Autodesk Fusion</h1>
+<p align="center"><img src="docs/assets/filamentra-icon.png" width="160" alt="Goddess with a spool of filament"></p>
 <p align="center"><strong>Goddess of filaments. Find your shade before you print.</strong><br>Discover real 3D-printing filaments by manufacturer, product line, and color — and bring their appearances into your Fusion designs.</p>
 
 <p align="center"><a href="README.ru.md">Русский</a> · <a href="https://github.com/4FusionLab/Filamentra/issues">Feedback</a> · <a href="https://github.com/4FusionLab">4FusionLab</a></p>

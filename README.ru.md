@@ -1,4 +1,5 @@
 <h1 align="center">Filamentra для Autodesk Fusion</h1>
+<p align="center"><img src="docs/assets/filamentra-icon.png" width="160" alt="Богиня с катушкой филамента"></p>
 <p align="center"><strong>Богиня филаментов. Найди свой оттенок ещё до печати.</strong><br>Каталог реальных филаментов по производителям, линейкам и цветам — с установкой визуальных материалов прямо в модель Fusion.</p>
 
 <p align="center"><a href="README.md">English</a> · <a href="https://github.com/4FusionLab/Filamentra/issues">Обратная связь</a> · <a href="https://github.com/4FusionLab">4FusionLab</a></p>
